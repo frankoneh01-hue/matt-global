@@ -1,0 +1,144 @@
+<!-- Book a Delivery -->
+<section id="booking">
+  <div class="section-header">
+    <div>
+      <h2>Book a delivery</h2>
+      <p>
+        Use this form to schedule a local delivery with Matt Global Logistics in
+        Owings Mills and nearby areas. We’ll confirm your booking by phone or email.
+      </p>
+    </div>
+  </div>
+
+  <div class="contact-grid">
+    <div class="card">
+      <form>
+        <div>
+          <label for="b-name">Full Name</label>
+          <input
+            type="text"
+            id="b-name"
+            name="name"
+            placeholder="John Doe"
+            required
+          />
+        </div>
+
+        <div>
+          <label for="b-phone">Phone Number</label>
+          <input
+            type="tel"
+            id="b-phone"
+            name="phone"
+            placeholder="443-987-9820"
+            required
+          />
+        </div>
+
+        <div>
+          <label for="b-email">Email</label>
+          <input
+            type="email"
+            id="b-email"
+            name="email"
+            placeholder="you@example.com"
+          />
+        </div>
+
+        <div>
+          <label for="pickup">Pickup Address</label>
+          <input
+            type="text"
+            id="pickup"
+            name="pickup"
+            placeholder="Street, city, ZIP"
+            required
+          />
+        </div>
+
+        <div>
+          <label for="dropoff">Drop-off Address</label>
+          <input
+            type="text"
+            id="dropoff"
+            name="dropoff"
+            placeholder="Street, city, ZIP"
+            required
+          />
+        </div>
+
+        <div>
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" name="date" required />
+        </div>
+
+        <div>
+          <label for="time">Preferred Time</label>
+          <input type="time" id="time" name="time" />
+        </div>
+
+        <div>
+          <label for="size">Item Size / Type</label>
+          <select id="size" name="size">
+            <option value="">Select an option</option>
+            <option value="small">Small package (documents, small box)</option>
+            <option value="medium">Medium (multiple boxes, small appliance)</option>
+            <option value="large">Large (furniture or bulky items)</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="notes">Special instructions</label>
+          <textarea
+            id="notes"
+            name="notes"
+            placeholder="Gate code, fragile items, contact preferences, etc."
+          ></textarea>
+        </div>
+
+        <!-- Note: To make this form actually send data,
+             you'll need to connect it to email or a backend later. -->
+        <button type="submit" class="btn btn-primary">
+          Submit Booking Request
+        </button>
+      </form>
+    </div>
+
+    <div class="contact-info">
+      <div>
+        <h3>Booking details</h3>
+        <p>
+          Once you submit your request, we’ll review your pickup and drop-off
+          information and contact you to confirm the time, price, and driver.
+        </p>
+      </div>
+
+      <div class="contact-row">
+        <span>
+          <span class="contact-label">Service area:</span>
+          Owings Mills, Maryland and nearby cities (Reisterstown, Pikesville,
+          Randallstown, Towson, Baltimore area).
+        </span>
+        <span>
+          <span class="contact-label">Phone for urgent bookings:</span>
+          443-987-9820
+        </span>
+        <span>
+          <span class="contact-label">Email:</span>
+          mattgloballogistics7@gmail.com
+        </span>
+      </div>
+
+      <div class="contact-row">
+        <span>
+          <span class="contact-label">Typical booking:</span>
+          Same-day or next-day local deliveries, depending on availability.
+        </span>
+        <span>
+          For urgent deliveries, please call or text after submitting your request
+          so we can prioritize your trip.
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
